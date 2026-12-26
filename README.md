@@ -30,5 +30,7 @@ Do these once, in Session 01:
 | `02-finishing-the-caesar-cipher/`              | Session 02 | Check `shift.py` against the take-home test plan. |
 | `03-caesar-functions/`                         | Session 04 | Build `caesar.py` and `letters.py`, and check them against the take-home test plan. |
 | `04-modules-and-main-guard/`                   | Session 05 | Keep your `caesar.py` and `vault.py` from class.                 |
+| `05-lists-dicts-and-documents/`                | Session 06 | Keep your `caesar.py` and `vault.py` from class. |
+| `mid-term/`                                    | Session 06 | Build `vault.py` and `trains.py` for the mid-term, and check them against the Mid-term Assessment PDF on the LMS. |
 
 The folder for each later session arrives here before that session starts.
